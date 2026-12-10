@@ -182,6 +182,7 @@ Detailed mapping of different product offerings from major cloud providers is av
 ## Interview Preparation
 
 - [Data Engineering Interview Questions](https://data-flair.training/blogs/data-engineering-interview-questions/) - Collection of data engineering interview questions.
+- [Data Engineering Interview Guide](https://github.com/design-gurus/data-engineering-interview) - Free guide to the interview loop (SQL, data modeling, pipeline design, coding) with six pipeline design walkthroughs.
 - [System Design Interview Questions](https://www.designgurus.io/course/grokking-the-system-design-interview) - System design interview questions and resources.
 
 ## Contributing
